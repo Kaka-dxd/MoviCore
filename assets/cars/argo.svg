@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="bgA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3f5f8"/>
+      <stop offset="70%" stop-color="#e7ecf2"/>
+      <stop offset="100%" stop-color="#d8e0ea"/>
+    </linearGradient>
+    <linearGradient id="bodyA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="60%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <radialGradient id="shadowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(15,23,42,0.34)"/>
+      <stop offset="100%" stop-color="rgba(15,23,42,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#bgA)"/>
+  <ellipse cx="200" cy="196" rx="146" ry="22" fill="url(#shadowA)"/>
+  <!-- Hatchback Body (Red Fiat Argo style) -->
+  <path d="M56 164 C54 146 66 132 94 126 L142 94 C164 82 198 80 248 83 C280 86 308 102 326 126 L340 144 C344 156 340 168 332 174 L58 174 Z" fill="url(#bodyA)" stroke="#7f1d1d" stroke-width="1.5"/>
+  <!-- Windows -->
+  <path d="M138 118 L162 93 C182 88 214 88 236 90 L262 118 Z" fill="#1e293b"/>
+  <path d="M270 118 L244 91 C268 94 292 104 308 118 Z" fill="#273649"/>
+  <!-- Grille & Headlight -->
+  <path d="M58 148 L96 148 L88 164 L60 162 Z" fill="#18181b"/>
+  <path d="M62 134 L94 130 L84 142 L60 142 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- Wheels -->
+  <circle cx="118" cy="174" r="27" fill="#111827"/>
+  <circle cx="118" cy="174" r="17" fill="#cbd5e1"/>
+  <circle cx="118" cy="174" r="7" fill="#475569"/>
+  <circle cx="288" cy="174" r="27" fill="#111827"/>
+  <circle cx="288" cy="174" r="17" fill="#cbd5e1"/>
+  <circle cx="288" cy="174" r="7" fill="#475569"/>
+</svg>
